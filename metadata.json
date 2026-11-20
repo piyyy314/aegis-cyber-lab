@@ -1,0 +1,6 @@
+{
+  "name": "Aegis Cyber Lab Portal",
+  "description": "Unified platform for Post-Quantum Cryptography, QE-BIM simulations, and laboratory workspace setup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

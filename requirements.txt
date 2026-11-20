@@ -1,0 +1,36 @@
+# ==============================================================================
+# AEGIS CYBERSECURITY LAB - PYTHON DEPENDENCY COMPLIANCE
+# Generated for: Unified Research, Auditing & Quantum Emulation Workspace
+# ==============================================================================
+
+# --- UI, Orchestration & Formatting ---
+rich>=13.0.0            # Advanced terminal rendering, tables, logs, and progress bars
+numpy>=1.24.0           # High-performance multi-dimensional arrays & numerical operations
+
+# --- Network Monitoring & Packet Analysis ---
+scapy>=2.5.0            # Interactive packet manipulation, sniffing, and crafting
+
+# --- Classical & Network Cryptography ---
+cryptography>=41.0.0    # Secure cryptographic recipes and primitives
+paramiko>=3.3.0         # SSHv2 protocol implementation for remote administration
+impacket>=0.11.0        # Network protocols parsing and crafting library
+
+# --- Binary Analysis, Disassembly & Emulation ---
+angr>=9.2.0             # Binary analysis framework, symbolic execution, and emulation
+z3-solver>=4.12.0       # SMT solver for symbolic constraints solving
+capstone>=5.0.0         # Multi-platform, multi-architecture disassembly framework
+keystone-engine>=0.9.2  # Multi-platform, multi-architecture assembler framework
+
+# --- Machine Learning & Data Science ---
+scikit-learn>=1.2.0     # Machine learning library (Isolation Forest, SVM, Random Forest)
+pandas>=2.0.0           # Data analysis, dataframes, and structured data manipulation
+scipy>=1.10.0           # Scientific and technical computing (FFT, signal processing)
+
+# --- Quantum Computation & Emulation ---
+qiskit>=0.44.0          # Quantum SDK for circuit design and simulation
+qiskit-aer>=0.12.0      # High-performance simulator framework for Qiskit
+pennylane>=0.32.0       # Cross-platform Python library for quantum machine learning
+
+# --- Notebooks, Visualization & Reports ---
+jupyterlab>=4.0.0       # Web-based interactive development environment
+matplotlib>=3.7.0       # Publication-quality charts and visualizations
