@@ -1,5 +1,3 @@
-<div align="center">
-
 # ⛨ AEGIS // CYBER LAB PORTAL
 
 **LOCAL WORKSPACE PROVISIONING · QUANTUM-ENGINEERING SIMULATION · TOOL REFERENCES**
@@ -7,13 +5,12 @@
 [![React 19](https://img.shields.io/badge/React-19-61dafb.svg?style=for-the-badge&logo=react)](https://react.dev/)
 [![Vite 8](https://img.shields.io/badge/Vite-8-646cff.svg?style=for-the-badge&logo=vite)](https://vite.dev/)
 [![TypeScript 7](https://img.shields.io/badge/TypeScript-7-3178c6.svg?style=for-the-badge&logo=typescript)](https://www.typescriptlang.org/)
-[![Node.js 22+](https://img.shields.io/badge/Node.js-22%2B-339933.svg?style=for-the-badge&logo=nodedotjs)](https://nodejs.org/)
+[![Node.js 22.12+](https://img.shields.io/badge/Node.js-22.12%2B-339933.svg?style=for-the-badge&logo=nodedotjs)](https://nodejs.org/)
 
 *A React/Vite portal for configuring a local cybersecurity and quantum-computing research workspace, with a QE-BIM simulation interface, dependency references, and generated setup guidance.*
 
 **Repository controls:** no CI workflow, lockfile, or root license file is currently present. Build-status and license badges are intentionally omitted until those controls are established.
 
-</div>
 
 ---
 
