@@ -34,3 +34,4 @@ pennylane>=0.32.0       # Cross-platform Python library for quantum machine lear
 # --- Notebooks, Visualization & Reports ---
 jupyterlab>=4.0.0       # Web-based interactive development environment
 matplotlib>=3.7.0       # Publication-quality charts and visualizations
+Pillow>=13.1.0  # CVE-2026-137940: ImageMath integer overflow fix
